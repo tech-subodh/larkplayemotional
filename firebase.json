@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "public",
+    "trailingSlash": false,
+    "rewrites": [
+      {
+        "source": "/cap.json",
+        "destination": "/Cap.json"
+      }
+    ]
+  }
+}
